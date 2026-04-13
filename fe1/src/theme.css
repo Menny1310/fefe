@@ -1,0 +1,36 @@
+/* src/theme.css
+   Design tokens – tất cả màu sắc lấy từ đây */
+
+:root {
+  /* ── Brand colors ── */
+  --blue-grad-start : #005AE0;
+  --blue-grad-end   : #00317A;
+  --blue-primary    : #005AE0;
+  --blue-dark       : #00317A;
+  --blue-light-bg   : #CFE5F9;   /* sidebar, table card bg */
+  --blue-lighter    : #e8f3fd;   /* table row alternate */
+  --blue-header-row : #d6ecf8;   /* table thead */
+  --blue-active-nav : #ffffff;   /* active nav text */
+
+  /* ── Neutral ── */
+  --white     : #ffffff;
+  --gray-50   : #f8fafc;
+  --gray-100  : #f0f4f8;
+  --gray-200  : #e2e8f0;
+  --gray-400  : #94a3b8;
+  --gray-600  : #64748b;
+  --gray-800  : #1e293b;
+  --text-main : #1a2340;
+
+  /* ── Status ── */
+  --green-text  : #16a34a;
+  --red-text    : #dc2626;
+  --orange-text : #d97706;
+
+  /* ── Font ── */
+  --font : 'Be Vietnam Pro', sans-serif;
+
+  /* ── Shadow ── */
+  --shadow-card : 0 2px 12px rgba(0,90,224,0.08);
+  --shadow-modal: 0 8px 40px rgba(0,49,122,0.18);
+}
